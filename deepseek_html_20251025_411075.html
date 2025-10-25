@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя первая веб-страница</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Добро пожаловать на мой сайт!</h1>
+            <nav>
+                <a href="#about">О нас</a> |
+                <a href="#services">Услуги</a> |
+                <a href="#contact">Контакты</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>О нас</h2>
+                <p>зюзя.</p>
+                <img src="https://via.placeholder.com/400x200" alt="Пример изображения">
+            </section>
+
+            <section id="services">
+                <h2>Наши зюзи</h2>
+                <ul>
+                    <li>Веб-зюзя</li>
+                    <li>Дизайн зюзи</li>
+                    <li>Консультации зюзя</li>
+                </ul>
+            </section>
+
+            <section id="contact">
+                <h2>Контакты</h2>
+                <form>
+                    <label for="name">Имя зюзи:</label><br>
+                    <input type="text" id="name" name="name"><br><br>
+                    
+                    <label for="email">Email зюзи:</label><br>
+                    <input type="email" id="email" name="email"><br><br>
+                    
+                    <label for="message">Сообщение зюзи:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+                    
+                    <input type="submit" value="Отправить зюзе">
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Мой сайт. Все права защищены.</p>
+        </footer>
+    </div>
+</body>
+</html>
